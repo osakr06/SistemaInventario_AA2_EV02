@@ -1,0 +1,16 @@
+EVIDENCIA SENA: GA7-220501096-AA2-EV02
+NOMBRE: Módulos de software codificados y probados
+
+ESTE PROYECTO ES LA VERSIÓN WEB DEL SISTEMA DE INVENTARIO.
+Tecnologías: Java, Jakarta Servlets, JSP, JDBC, SQLite y Maven.
+Servidor: Apache Tomcat 11.
+
+PARA EMPEZAR:
+1. Abre esta carpeta en Visual Studio Code.
+2. Abre una terminal en la carpeta donde está pom.xml.
+3. Ejecuta: mvn clean package
+4. Despliega target/sistema-inventario-web.war en Tomcat 11.
+5. Abre http://localhost:8080/sistema-inventario-web/
+
+Lee README.md para ver las instrucciones completas.
+Antes de entregar, ejecuta las pruebas locales, guarda capturas reales y actualiza ENLACE_REPOSITORIO.txt con el repositorio GitHub creado para EV02.

@@ -1,5 +1,1 @@
-EVIDENCIA: GA7-220501096-AA2-EV02
-PROYECTO: Sistema de Inventario Web con Java Servlets, JSP, JDBC y SQLite
-
-REPOSITORIO GITHUB:
-PENDIENTE: crear el repositorio público SistemaInventario_AA2_EV02 y pegar aquí su URL HTTPS.
+﻿https://github.com/osakr06/SistemaInventario_AA2_EV02
